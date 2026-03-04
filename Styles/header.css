@@ -1,5 +1,4 @@
 header {
-  padding-block: 32px;
   font: var(--text-md);
 }
 
@@ -12,6 +11,13 @@ header .container {
 #profile {
   display: flex;
   gap: 32px;
+}
+
+#profile img {
+  width 176px;
+  height: 176px;
+  object-fit: cover;
+  padding-bottom: 32px;
 }
 
 #profile > div {
